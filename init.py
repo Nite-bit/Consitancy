@@ -1,0 +1,10 @@
+# Constructor Method (__init__)
+# The __init__ method is a special method that automatically runs when you create a new object. It initializes the object's attributes.
+class Book:
+    # TODO: Add the __init__ method that takes title, author, and pages parameters
+    def __init__ (self, title ,author, pages):
+        # TODO: Initialize the title, author, and pages attributes using self
+        # Example: self.title = title
+        self.title = title
+        self.author = author
+        self.pages = pages
