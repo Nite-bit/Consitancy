@@ -4,7 +4,7 @@
 # In simple words, jab koi function khud ko baar-baar call karta hai until 
 # a particular condition is satisfied, it is called recursion.
 
-# Print numbers from 5 to 1 using recursion.
+#1 Print numbers from 5 to 1 using recursion.
 def countdown(n):
     if n == 0:
         return
@@ -14,7 +14,7 @@ def countdown(n):
 
 countdown(5)
 
-# The Fibonacci series is a sequence in which each number is the sum of the previous two numbers.
+#2 The Fibonacci series is a sequence in which each number is the sum of the previous two numbers.
 def fibonacci(n):
     if n <= 1:
         return n
@@ -24,7 +24,7 @@ def fibonacci(n):
 for i in range(8):
     print(fibonacci(i), end=" ")
 
-# The factorial of a number is the multiplication of all positive integers from 1 to that number.
+#3 The factorial of a number is the multiplication of all positive integers from 1 to that number.
 def factorial(n):
     if n == 0 or n == 1:
         return 1
@@ -33,7 +33,7 @@ def factorial(n):
 
 print(factorial(5))
 
-# Calculate the sum of numbers from 1 to 5.
+#4 Calculate the sum of numbers from 1 to 5.
 
 def total(n):
     if n == 0:
