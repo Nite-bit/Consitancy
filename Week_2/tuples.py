@@ -36,3 +36,18 @@ print(t3[2:])
 
 print(t5)
 t5[-1][0]
+
+# Editing items in tuple/Deleting in tuple
+print(t5)
+del t5[-1]
+
+# Operation on Tuples
+# + and *
+t1 = (1,2,3,4)
+t2 = (5,6,7,8)
+print(t1 + t2)
+# membership
+print(1 in t1)
+# iteration/loops
+for i in t3:
+ print(i)
