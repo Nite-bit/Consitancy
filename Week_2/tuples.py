@@ -57,3 +57,8 @@ print(sum(d))
 print(min(d))
 print(max(d))
 print(sorted(d))
+
+# zipping tuples
+a = (1,2,3,4)
+b = (5,6,7,8)
+tuple(zip(a,b))
