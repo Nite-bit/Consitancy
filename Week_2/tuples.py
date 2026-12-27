@@ -43,11 +43,20 @@ del t5[-1]
 
 # Operation on Tuples
 # + and *
-t1 = (1,2,3,4)
-t2 = (5,6,7,8)
-print(t1 + t2)
+f1 = (1,2,3,4)
+f2 = (5,6,7,8)
+print(f1 + f2)
 # membership
-print(1 in t1)
+print(1 in f1)
 # iteration/loops
-for i in t3:
+for i in f3:
  print(i)
+
+# Tuple Functions
+# len/sum/min/max/sorted
+d = (1,2,3,4,5)
+print(len(d))
+print(sum(d))
+print(min(d))
+print(max(d))
+print(sorted(d))
