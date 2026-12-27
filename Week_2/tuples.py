@@ -48,9 +48,6 @@ f2 = (5,6,7,8)
 print(f1 + f2)
 # membership
 print(1 in f1)
-# iteration/loops
-for i in f3:
- print(i)
 
 # Tuple Functions
 # len/sum/min/max/sorted
